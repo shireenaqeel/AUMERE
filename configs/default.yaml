@@ -1,0 +1,16 @@
+# Default configuration. Experiment configs can override any of these keys.
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  external: data/external
+  models: models
+  figures: reports/figures
+
+data:
+  test_size: 0.2
+  val_size: 0.1
+
+training: {}
